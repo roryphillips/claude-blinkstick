@@ -1,0 +1,12 @@
+[Unit]
+Description=Claude Code BlinkStick Harness
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/claude-blinker serve
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

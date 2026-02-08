@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": ["$HOME/programming/personal/claude-blinker/scripts/claude-hook.sh"]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": ["$HOME/programming/personal/claude-blinker/scripts/claude-hook.sh"]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": ["$HOME/programming/personal/claude-blinker/scripts/claude-hook.sh"]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": ["$HOME/programming/personal/claude-blinker/scripts/claude-hook.sh"]
+      }
+    ]
+  }
+}
